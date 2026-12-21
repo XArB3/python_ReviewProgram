@@ -1,3 +1,4 @@
 .venv/
 .vscode/
 学习记录
+__pycache__/
