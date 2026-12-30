@@ -1,0 +1,16 @@
+git学习{
+    工作区--git add--》暂存区--git commit--》本地仓库
+    
+    git --version
+    git config --list
+    git config user.name ""
+    git config user.emal ""   
+    git add 这里写文件名或路径或点（.）
+    git commit -m 写记录自命名名称
+}
+FastAPI学习{
+    路由：是url地址和函数的映射关系，或者说路由表更容易理解。
+    路径参数：url/{变量} -- def （变量）：变量可用,一般为str需要转换，访问：url/变量
+    查询参数：
+    请求体参数：
+}
